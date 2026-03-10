@@ -1,0 +1,30 @@
+/* In Tailwind v4 (using @tailwindcss/postcss), 
+  @import "tailwindcss" replaces the old @tailwind base/components/utilities.
+  This is a standard CSS at-rule and often resolves VS Code linting warnings.
+*/
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    background-color: #050507;
+    overflow-x: hidden;
+    color: #00ff9d;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+}
+
+/* Base scrollbar for the entire window */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+::-webkit-scrollbar-thumb {
+  background: #18181b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #27272a;
+}
